@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zholamannursultan1130-debug.github.io/orvyn-site/sitemap.xml
